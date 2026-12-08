@@ -1,0 +1,393 @@
+一级条目	二级条目	页码	备注
+Aberration		148	
+Aberration	G_2	155	
+Aberration	Bayesian	153, 158	
+Aberration	generalized	155–157	
+Aberration	minimum aberration designs	9, 148, 149, 153, 154, 161	
+Active learning			
+Active learning	Cohn	129	
+Active learning	MacKay	131	
+Active learning			参见 Sequential
+Aliasing		146–148, 152, 153	
+Aliasing	complex	149	
+Aliasing	matrix	147	
+Bayesian			
+Bayesian	computation	78, 104	
+Bayesian	optimization	133	
+Bayesian	quadrature	108	
+Brownian motion		99, 100, 121, 122	
+Brownian motion	kernel	82	
+Candidate set		26, 66, 80, 130	
+Chebyshev		11–13, 27, 41, 42, 59, 62	
+Clustering		48	
+Clustering	Lq-quantization	107	
+Clustering	kmeans	48, 108, 176, 193	函数
+Clustering-based design		47	
+Clustering-based design	SFDesign	48	函数
+Clustering-based design	kmeans	48	函数
+Coding			
+Coding	Helmert	154	
+Coding	orthogonal polynomial	154	
+Coding	treatment	154	
+Constrained region		65, 66, 80, 81, 108, 109, 158, 160	
+Coresets		185	
+Coresets			参见 Subsample
+Correlation function		16	
+Correlation function	exponential	17, 174	
+Correlation function	Gaussian	16, 32, 45, 48, 49, 52, 61, 152	
+Correlation function	Matérn	17	
+Correlation function	multiplicative inverse multiquadric	131, 138	
+Correlation function	power exponential	17, 202	
+Correlation function	rational quadratic	17, 53, 138	
+Correlation function	Wendland	203	
+Covering design		51	
+Covering design			参见 Minimax
+Cross-validation		14, 16, 19, 28, 30, 32, 80, 128, 190	
+Cross-validation	generalized	28	
+Data splitting		188	
+Data splitting	SPlit	188–191	函数
+Data splitting	DUPLEX	188	
+Data splitting			参见 Twinning
+Defining contrast subgroup		148	
+Defining relation		147	
+Design generator		147	
+Designs			
+Designs	A-optimal	25	
+Designs	approximate	169	
+Designs	Bayesian optimal	170	
+Designs	Bayesian-inspired	149	
+Designs	branching	70	
+Designs	central composite	157	
+Designs	clustering-based	47	
+Designs	cross array	46	
+Designs	D-optimal	25, 144	
+Designs	definitive screening	163	
+Designs	exact	169	
+Designs	four-level	154	
+Designs	fractional factorial	143	
+Designs	G-optimal	25	
+Designs	generalized minimum aberration	155	
+Designs	I-optimal	25	
+Designs	IMSE optimal	40	
+Designs	inverse	135	
+Designs	IRMSE optimal	40	
+Designs	Latin hypercube	56	
+Designs	marginally coupled	68	
+Designs	maximin	52	
+Designs	maximin Latin hypercube	58	
+Designs	maximum entropy	43	
+Designs	maximum resolution	148	
+Designs	MaxPro	60, 229	
+Designs	minimax	49	
+Designs	minimum aberration	9, 148	
+Designs	minimum energy	75	
+Designs	mixture	158	
+Designs	MMSE optimal	42	
+Designs	MOF AT	120	
+Designs	Morris	118	
+Designs	nested	71	
+Designs	nested BFS	74	
+Designs	nonregular	145	
+Designs	OF AT	118	
+Designs	orthogonal arrays	155	
+Designs	orthogonal Latin hypercube	59	
+Designs	orthogonal-maximin Latin hypercube	59	
+Designs	Plackett-Burman	149	
+Designs	prediction-based	39	
+Designs	regular	145	
+Designs	response surface	157	
+Designs	robust	175	
+Designs	screening	111	
+Designs	sequential	127	
+Designs	simplex centroid designs	159	
+Designs	simplex lattice designs	158	
+Designs	single array	158	
+Designs	sliced Latin hypercube	67	
+Designs	Sobol’	120	
+Designs	space-filling	47	
+Designs	sparse grids	13	
+Designs	stacking	74	
+Designs	support points	97	
+Designs	three-level	154	
+Designs	two-level	143	
+Designs	uniform	89	
+Designs	weighted space-filling	75	
+Discrepancy			
+Discrepancy	centered L_2	93	
+Discrepancy	kernel	93	
+Discrepancy	maximum mean	103	
+Discrepancy	measures	93	
+Discrepancy	model	177, 182	
+Discrepancy	star L_2	90, 93	
+Discrepancy	wrap-around	93	
+Discrepancy			参见 model bias
+Divide-and-conquer		190	
+Empirical distribution		27, 89, 90, 98, 99, 103, 185, 189	
+Energy distance		98–100, 103, 157, 158, 186, 189, 191	
+Factors			
+Factors	branching	70	
+Factors	continuous	67	
+Factors	control	46	
+Factors	discrete-numeric	67	
+Factors	nested	70	
+Factors	noise	46	
+Factors	qualitative	66	
+Factors	quantitative	67	
+Factors	shared	70	
+Fill distance		50	
+Fill distance			参见 Covering radius
+FIRST		199	
+FIRST	first	200	函数
+FIRST	pyfirst	200	函数
+Function			
+Function	completely monotone	33	
+Function	positive definite	14	
+Function	positive semi-definite	14	
+Function	radial	14	
+Gaussian process		7, 19, 82, 92, 109, 116, 128, 130, 150, 172, 177, 187, 200	
+Gaussian process	rkriging	23, 32, 65, 116, 130, 134, 135, 152, 187, 200	函数
+Gaussian process	Brownian motion	99, 121	
+Gaussian process	composite	192	
+Gaussian process	deep	74	
+Gaussian process	empirical Bayes	21	
+Gaussian process	functional	173	
+Gaussian process	global	201	
+Gaussian process	graphical	74	
+Gaussian process	heteroskedastic	157	
+Gaussian process	hierarchical Bayes	22	
+Gaussian process	local	201	
+Gaussian process	orthogonal	35, 178	
+Gaussian process	treed	192	
+Gaussian process	TwinGP	201	
+Gaussian process	Vecchia’s approximation	201	
+Gaussian process			参见 Kriging
+Goodness-of-fit		97, 98	
+Goodness-of-fit	Cramér-von Mises	90, 97	
+Goodness-of-fit	Kolmogorov-Smirnov	89, 97	
+Goodness-of-fit			参见 Energy distance
+Hadamard product		16, 45	
+Half-normal plot		146, 152	
+Hypersphere		77, 109	
+Hypersphere	uniformly	109	函数
+Identifiability		167, 178	
+Identifiability	structural	167, 179	
+Importance support points		106, 170, 179, 191	
+Information theory		7	
+Information theory	entropy	43, 130, 170	
+Information theory	expected information gain	170	
+Information theory	Fisher information	168, 171, 180	
+Interval score		36, 204	
+Inverse distance weighting predictor		35	
+Inverse probability transform		27, 83, 96, 97, 101, 108, 159	
+Kennedy-O’Hagan model		177	
+Kernel		20, 29, 93, 203	
+Kernel	Brownian motion	82	
+Kernel	Brownian sheet	93	
+Kernel	density	103, 104	
+Kernel	discrepancy	93	
+Kernel	distance-based	102	
+Kernel	Euclidean	102	
+Kernel	Gaussian	30, 102	
+Kernel	herding	102	
+Kernel	inverse quadratic	53	
+Kernel	positive definite	102	
+Kernel	rational quadratic	61	
+Kernel	ridge regression	28, 30, 32	
+Kernel			参见 Correlation function
+Kernel herding		102	
+Koksma-Hlawka inequality		91, 99	
+Kriging		16	
+Kriging	rkriging	23, 32, 65, 116, 130, 134, 135, 152, 187, 200	函数
+Kriging	intrinsic	99	
+Kriging	ordinary	18	
+Kriging	rational	34, 35	
+Kriging	universal	33	
+Kriging			参见 Gaussian process
+Kronecker product		151, 173	
+Leave-out-covariate		198	
+Leverage		28	
+Linear predictor		17, 28, 33	
+Matrix			
+Matrix	Matrix	167	函数
+Matrix	rankMatrix	167	函数
+Matrix	identities	15, 26, 152, 173	
+Maximin		52, 75, 77	
+Maximin	SFDesign	54	函数
+Maximin	maximin.augment	55	函数
+Maximin	maximin	75	函数
+Maximin	sequential	55	
+Maximin	sphere packing	55	
+Maximin LHD		58, 108	
+Maximin LHD	SFDesign	58	函数
+Maximin LHD	SLHD	58, 67	函数
+MaxPro		60, 77, 101, 130, 156	
+MaxPro	MaxProAugment	64, 85	函数
+MaxPro	MaxProQQ	69, 84	函数
+MaxPro	MaxPro	62	函数
+MaxPro	SFDesign	62	函数
+MaxPro	maxpro.remove	74	函数
+MaxPro	criterion	60, 69, 102, 156	
+MaxPro	LHD	62, 108, 122, 136, 137	
+MaxPro	sequential	64, 179	
+Mean reversion		187	
+Minimax		49	
+Minimax	LatticeDesign	52	函数
+Minimax	minimaxdesign	52	函数
+Minimax	covering design	51	
+Minimum energy designs		75, 76, 78, 83, 105	
+Minimum energy designs	mined	79	函数
+Minimum energy designs	constrained	80	
+Minimum energy designs	sequential	77	
+Mixture experiments		158	
+Mixture experiments	mixexp	159	函数
+Mixture experiments	mixture-of-mixtures	160	
+MOF AT design		120, 122, 123, 131	
+MOF AT design	MOFAT	123	函数
+Monte Carlo		5, 48, 93, 94, 99–101, 103, 113, 116, 119, 121, 129, 171, 198, 199	
+Monte Carlo	high-dimensional integration	78, 91, 113, 170	
+Monte Carlo	MCMC	22, 104	
+Monte Carlo	PMC	106	
+Morris			
+Morris	elementary effects	118	
+Morris	screening	118	
+MSE-rep points		103	
+MSE-rep points			参见 Principal points
+Multifidelity		85	
+Multifidelity	fidelity parameter	81	
+Multifidelity	finite element analysis	71, 81	
+Multifidelity	mesh density	82	
+Multifidelity	model	72, 82, 85	
+Multifidelity	nested designs	71	
+Multiplet		195	
+Multiplet	multiplet	194	函数
+Multiplet			参见 Twinning
+Noise factors		46	
+Noise factors	external	46	
+Noise factors	internal	46	
+Nugget		32, 134	
+Numerical integration		41, 80, 91	
+Numerical integration			参见 Monte-Carlo
+Optimization		132	
+Optimization	optim	42	函数
+Optimization	Bayesian	132, 175	
+Optimization	convex-concave procedure	100	
+Optimization	derivative-free	167	
+Optimization	difference-of-convex	100, 186	
+Optimization	discrete	186	
+Optimization	expected improvement	133	
+Optimization	Fedorov exchange algorithm	26, 144	
+Optimization	genetic algorithm	58	
+Optimization	global	54, 132	
+Optimization	gradient-based	54, 61, 153	
+Optimization	greedy	64	
+Optimization	LBFGS	42	
+Optimization	local	132	
+Optimization	majorization-minimization	100	
+Optimization	mixed integer programming	169	
+Optimization	particle swarm	52	
+Optimization	robust parameter design	109	
+Optimization	sequential	73	
+Optimization	simulated annealing	58	
+Optimization	stochastic	187	
+Polynomial			
+Polynomial	Chebyshev	11, 12	
+Polynomial	interpolation	10–14	
+Polynomial	Lagrange interpolation	10	
+Polynomial	orthogonal coding	154	
+Polynomial	regression	24, 30	
+Principle			
+Principle	effect heredity	147	
+Principle	effect hierarchy	146, 153	
+Quantization		48, 107	
+Quantization			参见 Clustering
+Quasi-Monte Carlo		93, 113, 129	
+Quasi-Monte Carlo	spacefillr	93	函数
+Quasi-Monte Carlo	PQMC	104	
+Quasi-Monte Carlo	Sobol’ sequence	93	
+Radial basis functions		13, 14, 28	
+Regression		23	
+Regression	Bayesian	145	
+Regression	GP	7, 8, 30–32, 143, 201	
+Regression	kernel ridge	28, 30, 31	
+Regression	lasso	145	
+Regression	linear	7, 8, 23, 25, 27, 42, 112, 143, 144, 167, 168, 185, 192	
+Regression	logistic	180	
+Regression	nonlinear	4, 166, 167, 169	
+Regression	nonparametric	8, 25, 192, 197, 198	
+Regression	polynomial	24	
+Regression	probit	180	
+Regression	ridge	28, 30	
+Reproducing kernel Hilbert space		29, 103	
+Resolution		148, 157	
+Resolution	maximum resolution designs	148	
+Robust design		9, 175, 178	
+Robust design	nested	182	
+Robust parameter design		46, 109, 157, 158	
+Robust parameter design	cross array	46	
+Robust parameter design	single array	158	
+Runge’s phenomenon		11, 12	
+Scoring method		68	
+Sensitivity			
+Sensitivity	analysis	111	
+Sensitivity	derivative-based	116	
+Sensitivity	first-order index	112	
+Sensitivity	matrix	166	
+Sensitivity	total index	112	
+Sensitivity	variance-based	111	
+Separation distance		53–55	
+Separation distance			参见 packing radius
+Sequential			
+Sequential	OSFD	136	函数
+Sequential	designs	127	
+Sequential	herding	102	
+Sequential	maximin	55	
+Sequential	MaxPro	64	
+Sequential	minimum energy	77	
+Sequential			参见 Active learning
+Shapley values		198	
+Simplex		159, 160	
+Sobol’			
+Sobol’	design	120	
+Sobol’	first-order index	112	
+Sobol’	sequence	93	
+Sobol’	total index	112, 196	
+Sphere packing		55, 76	
+Sphere packing			参见 Maximin
+Subsample		185, 188, 191, 192, 199, 201	
+Subsample	SPlit	186	函数
+Subsample	subsample	186	函数
+Subsample	twinning	190	函数
+Subsample	support points-based	186	
+Support points		97, 103, 104, 160, 176, 186, 188, 189	
+Support points	support	101, 104, 160	函数
+Support points	importance	106, 170	
+Support points	projected	102	
+Support points	scenario reduction	187	
+Support points	stochastic programming	187	
+Support points			参见 Twinning
+Survey sampling		190	
+Survey sampling	BalancedSampling	191	函数
+Survey sampling	SPlit	191	函数
+Survey sampling	twinning	191	函数
+Survey sampling	spatial balance	191	
+Twinning		189	
+Twinning	twinning	190, 191, 201, 202	函数
+Uncertainty			
+Uncertainty	aleatoric	178	
+Uncertainty	epistemic	178	
+Uncertainty propagation		5, 6, 103, 104	
+Uniform design		89, 129, 161	
+Uniform design	SFDesign	93	函数
+Validation		64, 65, 194	
+Validation			参见 Cross-validation
+Variable selection		149, 196	
+Variable selection	backward elimination	199	
+Variable selection	forward	153, 199	
+Variable selection	Gauss-Dantzig selector	149	
+Variable selection	LARS	149	
+Variable selection	lasso	149	
+Variable selection	nonnegative garrote	153	
+Variable selection			参见 Factor screening
+Voronoi regions		47–50, 192, 193	
+Wordlength pattern		148, 153	
+Wordlength pattern	generalized	155	
