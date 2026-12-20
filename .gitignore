@@ -27,3 +27,10 @@
 *.synctex*
 *.pyg
 *-blx.bib
+
+# 书籍编译产物
+tex/document.pdf
+tex/document.aux
+tex/document.log
+tex/document.toc
+tex/document.synctex.gz
